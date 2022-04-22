@@ -20,7 +20,9 @@ Las anteriores ideas de proyecto fueron analizadas
 
 ## Problema/especificaciones
 
-## Interacción entre sistemas
+_- Iniciar con Problema/Especificaciones (Qué problemas resuelve) (aproximaciones/intentos que hemos realizado para resolver el problema y porqué hemos hecho cambios )_
+_- Comenzar desde lo general (diagrama general de cómo funciona) mostrar cómo interactúan los 4 módulos. Ir bajando niveles de abstracción hasta llegar a los diagramas detallados de hardware._
+_## Interacción entre sistemas_
 
 
 Lista
@@ -29,3 +31,10 @@ Lista
 * item n
 * item n
 * item n...
+
+## Documentaciones específicas de cada proyecto
+
+* Link 1
+* Link 2
+* Link 3
+* Link 4
