@@ -27,12 +27,12 @@ _## Interacción entre sistemas_
 
 [Insertar imágen con diagrama general de interacciones entre módulos del proyecto]
 
-Lista
-
-* item 1
-* item n
-* item n
-* item n...
+* _Funcionales_
+* _Físicas_
+* _Eléctricas_
+* _Legales/éticas_
+* _Económicas_
+* _Certificaciones_
 
 ## Documentaciones específicas de cada proyecto
 
