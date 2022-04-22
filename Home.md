@@ -46,6 +46,9 @@ Una de las principales características de un sistema inteligente es la capacida
 Se determinó que el diseño de la parte exterior protectora de los dispositivos se realizaría haciendo uso de software tipo CAD, pero este debe ser libre, o si es de pago debe estar licenciado. El profesor sugirió el uso de openSCAD.org. El objetivo es hacer estos diseños pensados para ser construidos con impresoras 3D y deben cumplir con estándares de calidad, dependiendo de la aplicación.
 * _Eléctricas_
 * _Legales/éticas_
+
+Para el proyecto y su prototipado se usará solamente las herramientas de software libre, y de herramientas a las cuales se tenga acceso por licencia. De igual forma se consultarán las normas las cuales deban cumplir cada uno de los elementos, de forma individual y en su conjunto, para que el proyecto pueda ser replicado y/o escalado según sea la necesidad, cumpliendo todas las normas que las funciones requieran, para su reproducción. 
+
 * _Económicas_
 * _Certificaciones_
 
