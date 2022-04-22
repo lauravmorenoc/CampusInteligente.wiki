@@ -30,7 +30,7 @@ Finalmente se decidió por una estructura bien definida para la realización del
 ![](https://github.com/lauravmorenoc/CampusInteligente/blob/main/Pro_dis.JPG)
 
 
-## Especificaciones
+## Especificaciones globales (Para todos los proyectos)
 
 _- Iniciar con Problema/Especificaciones (Qué problemas resuelve) (aproximaciones/intentos que hemos realizado para resolver el problema y porqué hemos hecho cambios )_
 _- Comenzar desde lo general (diagrama general de cómo funciona) mostrar cómo interactúan los 4 módulos. Ir bajando niveles de abstracción hasta llegar a los diagramas detallados de hardware._
@@ -38,10 +38,11 @@ _## Interacción entre sistemas_
 
 Una de las principales características de un sistema inteligente es la capacidad de conexión e intercambio de información. El sistema de campus inteligente permitirá que el usuario acceda a los diferentes servicios desde puntos de acceso, de tal manera que se puedan integrar servicios existentes actualmente en la universidad, con nuevos sistemas nuevos propuestos en el presente proyecto. Hoy en día la mayoría de los servicios cuentan con un punto de acceso a partir de tecnología móvil, y servicios web.
 
-[Insertar imágen con diagrama general de interacciones entre módulos del proyecto]
+[Insertar imagen con diagrama general de interacciones entre módulos del proyecto]
 
 * _Funcionales_
 * _Físicas_
+Se determinó que el diseño de la parte exterior protectora de los dispositivos se realizaría haciendo uso de software tipo CAD, pero este debe ser libre, o si es de pago debe estar licenciado. El profesor sugirió el uso de openSCAD.org. El objetivo es hacer estos diseños pensados para ser construidos con impresoras 3D y deben cumplir con estándares de calidad, dependiendo de la aplicación.
 * _Eléctricas_
 * _Legales/éticas_
 * _Económicas_
