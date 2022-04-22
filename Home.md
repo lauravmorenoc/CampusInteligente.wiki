@@ -25,6 +25,7 @@ _- Iniciar con Problema/Especificaciones (Qué problemas resuelve) (aproximacion
 _- Comenzar desde lo general (diagrama general de cómo funciona) mostrar cómo interactúan los 4 módulos. Ir bajando niveles de abstracción hasta llegar a los diagramas detallados de hardware._
 _## Interacción entre sistemas_
 
+[Insertar imágen con diagrama general de interacciones entre módulos del proyecto]
 
 Lista
 
