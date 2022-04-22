@@ -36,6 +36,8 @@ _- Iniciar con Problema/Especificaciones (Qué problemas resuelve) (aproximacion
 _- Comenzar desde lo general (diagrama general de cómo funciona) mostrar cómo interactúan los 4 módulos. Ir bajando niveles de abstracción hasta llegar a los diagramas detallados de hardware._
 _## Interacción entre sistemas_
 
+Una de las principales características de un sistema inteligente es la capacidad de conexión e intercambio de información. El sistema de campus inteligente permitirá que el usuario acceda a los diferentes servicios desde puntos de acceso, de tal manera que se puedan integrar servicios existentes actualmente en la universidad, con nuevos sistemas nuevos propuestos en el presente proyecto. Hoy en día la mayoría de los servicios cuentan con un punto de acceso a partir de tecnología móvil, y servicios web.
+
 [Insertar imágen con diagrama general de interacciones entre módulos del proyecto]
 
 * _Funcionales_
