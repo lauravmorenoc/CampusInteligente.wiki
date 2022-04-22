@@ -49,7 +49,9 @@ Cada uno de los sistemas debe contener funcionalidades que contemplen conductas 
 * _Físicas_
 
 Se determinó que el diseño de la parte exterior protectora de los dispositivos se realizaría haciendo uso de software tipo CAD, pero este debe ser libre, o si es de pago debe estar licenciado. El profesor sugirió el uso de openSCAD.org. El objetivo es hacer estos diseños pensados para ser construidos con impresoras 3D y deben cumplir con estándares de calidad, dependiendo de la aplicación.
+
 * _Eléctricas_
+
 Cada uno de los sistemas debe tener presente que las condiciones eléctricas de operación, priorizando la eficiencia energética, la obtención del recurso y las protecciones necesarias que los elementos se protejan ante fallos, para evitar posibles daños a sistemas que circundan el sistema, o a personas que sean usuarios de estos. 
 
 * _Legales/éticas_
@@ -57,6 +59,9 @@ Cada uno de los sistemas debe tener presente que las condiciones eléctricas de 
 Para el proyecto y su prototipado se usará solamente las herramientas de software libre, y de herramientas a las cuales se tenga acceso por licencia. De igual forma se consultarán las normas las cuales deban cumplir cada uno de los elementos, de forma individual y en su conjunto, para que el proyecto pueda ser replicado y/o escalado según sea la necesidad, cumpliendo todas las normas que las funciones requieran, para su reproducción. 
 
 * _Económicas_
+
+Para la elección de los elementos se tendrá en cuenta la lección de los elementos que cumplas con las condiciones de diseño, pero que sean los más económicos. De la misma forma, otro tipo de costos como los logísticos, se consideraran medios de compra más económicos sin causar traumatismo en los tiempos de diseño planteados. 
+
 * _Certificaciones_
 
 
