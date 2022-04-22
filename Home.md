@@ -64,7 +64,10 @@ Se determinó que se debe buscar las certificaciones pertinentes para cada dise�
 
 ## Documentaciones específicas de cada proyecto
 
-* Comedores: https://branched-sprint-7d3.notion.site/Comedores-2a23e29e8e694e339d9db8ad76a8483a
-* Bibliotecas/ Autopréstamo de libros: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL
-* Link 3
-* Link 4
+* **Comedores:** 
+
+Documentación: https://branched-sprint-7d3.notion.site/Comedores-2a23e29e8e694e339d9db8ad76a8483a
+PCB/Hardware:  https://github.com/lauravmorenoc/Comedores
+* **Bibliotecas**/ Autopréstamo de libros: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL
+* **Link 3**
+* **Link 4**
