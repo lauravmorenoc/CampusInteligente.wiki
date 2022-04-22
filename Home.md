@@ -58,6 +58,6 @@ Se determinó que se debe buscar las certificaciones pertinentes para cada dise�
 ## Documentaciones específicas de cada proyecto
 
 * Link 1
-* Bibliotecas: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL
+* Bibliotecas/ Autopréstamo de libros: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL
 * Link 3
 * Link 4
