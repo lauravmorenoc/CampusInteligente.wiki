@@ -41,6 +41,9 @@ Una de las principales características de un sistema inteligente es la capacida
 [Insertar imagen con diagrama general de interacciones entre módulos del proyecto]
 
 * _Funcionales_
+
+Cada uno de los sistemas debe contener funcionalidades que contemplen conductas humanas, limitaciones técnicas, así como la mayor cantidad de errores probables en el ambiente para el cual el sistema debe operar, como fallos eléctricos, usuarios indelicados, condiciones de seguridad física e informática, condiciones climáticas. 
+
 * _Físicas_
 
 Se determinó que el diseño de la parte exterior protectora de los dispositivos se realizaría haciendo uso de software tipo CAD, pero este debe ser libre, o si es de pago debe estar licenciado. El profesor sugirió el uso de openSCAD.org. El objetivo es hacer estos diseños pensados para ser construidos con impresoras 3D y deben cumplir con estándares de calidad, dependiendo de la aplicación.
