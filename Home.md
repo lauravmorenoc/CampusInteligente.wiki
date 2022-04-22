@@ -19,6 +19,8 @@ Las anteriores ideas de proyecto fueron analizadas por todo el grupo y se decidi
 
 Finalmente se decidió por una estructura bien definida para la realización del proyecto, se rechazó la propuesta de control de biosistemas puesto que no tenía intereses en común con las demás propuestas y se decidió tomar las problemáticas de Comedores UNAL, Bibliotecas UNAL y Bicirrun, para plantear una solución tecnológica desde la ingeniería electrónica y juntando esto a través de un sistema de información transversal a todas las soluciones que logre presentar a los usuarios información útil, para que su estancia en la universidad sea mucho más satisfactoria.
 
+![](https://github.com/lauravmorenoc/CampusInteligente/blob/main/Pro_dis.JPG)
+
 ## Especificaciones
 
 _- Iniciar con Problema/Especificaciones (Qué problemas resuelve) (aproximaciones/intentos que hemos realizado para resolver el problema y porqué hemos hecho cambios )_
