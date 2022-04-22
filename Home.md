@@ -1,5 +1,6 @@
 ## DISEÑO DE SISTEMAS ELECTRÓNICOS 2022-1 UNIVERSIDAD NACIONAL DE COLOMBIA 
 ## Proyecto campus inteligente
+
 Campus inteligente es una propuesta de los estudiantes de ingeniería electrónica que están tomando el curso de Diseño de Sistemas Electrónicos, para mejorar algunas de las condiciones que se tienen actualmente en la universidad.
 
 ## Problema/Propuestas iniciales
@@ -19,7 +20,10 @@ Las anteriores ideas de proyecto fueron analizadas por todo el grupo y se decidi
 
 Finalmente se decidió por una estructura bien definida para la realización del proyecto, se rechazó la propuesta de control de biosistemas puesto que no tenía intereses en común con las demás propuestas y se decidió tomar las problemáticas de Comedores UNAL, Bibliotecas UNAL y Bicirrun, para plantear una solución tecnológica desde la ingeniería electrónica y juntando esto a través de un sistema de información transversal a todas las soluciones que logre presentar a los usuarios información útil, para que su estancia en la universidad sea mucho más satisfactoria.
 
+<p align="center">
 ![](https://github.com/lauravmorenoc/CampusInteligente/blob/main/Pro_dis.JPG)
+</p>
+
 
 ## Especificaciones
 
