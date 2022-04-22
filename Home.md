@@ -30,7 +30,7 @@ Finalmente se decidió por una estructura bien definida para la realización del
 ![](https://github.com/lauravmorenoc/CampusInteligente/blob/main/Pro_dis.JPG)
 
 
-## Especificaciones globales (Para todos los proyectos)
+## Especificaciones globales (Para todos los sub-proyectos)
 
 _- Iniciar con Problema/Especificaciones (Qué problemas resuelve) (aproximaciones/intentos que hemos realizado para resolver el problema y porqué hemos hecho cambios )_
 _- Comenzar desde lo general (diagrama general de cómo funciona) mostrar cómo interactúan los 4 módulos. Ir bajando niveles de abstracción hasta llegar a los diagramas detallados de hardware._
@@ -72,6 +72,7 @@ Se determinó que se debe buscar las certificaciones pertinentes para cada dise�
 * **Comedores:** 
 
 Documentación: https://branched-sprint-7d3.notion.site/Comedores-2a23e29e8e694e339d9db8ad76a8483a
+
 PCB/Hardware:  https://github.com/lauravmorenoc/Comedores
 * **Bibliotecas**/ Autopréstamo de libros: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL
 * **Link 3**
