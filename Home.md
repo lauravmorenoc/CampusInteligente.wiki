@@ -2,7 +2,7 @@
 ## Proyecto campus inteligente
 Campus inteligente es una propuesta de los estudiantes de ingeniería electrónica que están tomando el curso de Diseño de Sistemas Electrónicos, para mejorar algunas de las condiciones que se tienen actualmente en la universidad.
 
-## Introducción/Propuestas iniciales
+## Problema/Propuestas iniciales
 El objetivo del curso de Diseño de Sistemas Electrónicos es construir un sistema que pueda ser manufacturado a escala, solucionando alguna problemática al utilizar los conocimientos que se han adquirido durante toda la carrera de Ingeniería Electrónica, es por ello que se plantearon algunas posibilidades de proyecto de parte de los estudiantes al comenzar el curso, que fueron depurandose hasta llegar a 4 posibilidades bien estructuradas, estas fueron:
 
 * Préstamo de Bicicletas: El prestamo de bicicletas inicialmente surgió de la problemática que existe al pedir prestada una bicicleta en el sistema de Bicirrun de la universidad. Actualmente se realizan cerca de 200 préstamos diarios en el sistema, para relizar trayectos que son muy concurridos (Cra 30 a Cyt) y que normalmente generan desabastecimiento de bicicletas en algunos puntos, lo cual no es solucionado con prontitud al no tener fuentes de información inmediata. Por otro lado es muy común encontrar largas filas en las horas "pico" del día que demoran el prestamo y funcionamiento eficiente del sistema de Bicirrun.
@@ -17,10 +17,9 @@ El objetivo del curso de Diseño de Sistemas Electrónicos es construir un siste
 
 Las anteriores ideas de proyecto fueron analizadas por todo el grupo y se decidió por realizar un proyecto que enfocara las esfuerzos de todo el grupo en culminarlo, así pues nació el proyecto Campus Inteligente. Se logró ver que la idea de Ciudad inteligente tenía un enfoque demasiado grande, por lo cual se intentó minimizarlo a un problema más cercano: la universidad; al hacer esto, la idea de tener integrados los sistemas dentro de la universidad confluyó con las ideas de mejoramiento de problemáticas dentro de la misma.
 
-Finalmente se decidió por una estructura bien definida para la realización del proyeco, se rechazó la propuesta de control de biosistemas puesto que no tenía intereses en común con las demás propuestas y se decidió tomar las problemáticas de Comedores UNAL, Bibliotecas UNAL y Bicirrun, para plantear una solución tecnológica desde la ingeniería electrónica y juntando esto a través de un sistema de información transversal a todas las soluciones que logre presentar a los usuarios información útil, para que su estancia en la universidad sea mucho más satisfactoria.
+Finalmente se decidió por una estructura bien definida para la realización del proyecto, se rechazó la propuesta de control de biosistemas puesto que no tenía intereses en común con las demás propuestas y se decidió tomar las problemáticas de Comedores UNAL, Bibliotecas UNAL y Bicirrun, para plantear una solución tecnológica desde la ingeniería electrónica y juntando esto a través de un sistema de información transversal a todas las soluciones que logre presentar a los usuarios información útil, para que su estancia en la universidad sea mucho más satisfactoria.
 
-
-## Problema/especificaciones
+## Especificaciones
 
 _- Iniciar con Problema/Especificaciones (Qué problemas resuelve) (aproximaciones/intentos que hemos realizado para resolver el problema y porqué hemos hecho cambios )_
 _- Comenzar desde lo general (diagrama general de cómo funciona) mostrar cómo interactúan los 4 módulos. Ir bajando niveles de abstracción hasta llegar a los diagramas detallados de hardware._
