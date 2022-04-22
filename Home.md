@@ -52,6 +52,9 @@ Para el proyecto y su prototipado se usará solamente las herramientas de softwa
 * _Económicas_
 * _Certificaciones_
 
+
+Se determinó que se debe buscar las certificaciones pertinentes para cada diseño específico de las PCB, dependiendo de las funcionalidades que cada una tenga. Al hacer esto se garantiza que los dispositivos no tendrían ningún problema para ser comercializados en el mercado y que serían seguros de usar para los clientes.
+
 ## Documentaciones específicas de cada proyecto
 
 * Link 1
