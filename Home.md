@@ -38,9 +38,7 @@ _## Interacción entre sistemas_
 
 Una de las principales características de un sistema inteligente es la capacidad de conexión e intercambio de información. El sistema de campus inteligente permitirá que el usuario acceda a los diferentes servicios desde puntos de acceso, de tal manera que se puedan integrar servicios existentes actualmente en la universidad, con nuevos sistemas nuevos propuestos en el presente proyecto. Hoy en día la mayoría de los servicios cuentan con un punto de acceso a partir de tecnología móvil, y servicios web.
 
-Ahora, teniendo esto en cuenta, lo primero que se hizo fue pensar en el aspecto funcional del proyecto, partiendo desde el punto de vista más general (sin especificaciones de hardware, tipos de datos, etc), enfocándonos en la forma en que estos sistemas deben operar para resolver los problemas. Después de cierto ensayo y error llegamos al desarrollo de la figura que se muestra a continuación:
-
-[Insertar imagen con diagrama general de interacciones entre módulos del proyecto]
+Ahora, teniendo esto en cuenta, lo primero que se hizo fue pensar en el aspecto funcional del proyecto, partiendo desde el punto de vista más general (sin especificaciones de hardware, tipos de datos, etc), enfocándonos en la forma en que estos sistemas deben operar para resolver los problemas. Después de discusiones y cierto ensayo y error llegamos al desarrollo las áreas que se muestra a continuación:
 
 * _Funcionales_
 
