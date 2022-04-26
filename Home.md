@@ -74,7 +74,9 @@ Documentación: https://branched-sprint-7d3.notion.site/Comedores-2a23e29e8e694e
 PCB/Hardware:  https://github.com/lauravmorenoc/Comedores
 * **Bibliotecas**/ Autopréstamo de libros: https://github.com/dfigueroa11/bibliotecas_autoprestamo_UNAL
 * **Sistema de Información**
+
 Documentación https://www.notion.so/Sistema-de-Informaci-n-05a7adcab99241039692f1daf2292a73
+
 PCB/Hardware https://github.com/dviracachas/Hardware-SI-Campus-Inteligente-UN
 
 * **Link 4**
