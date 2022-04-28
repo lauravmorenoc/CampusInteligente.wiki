@@ -80,4 +80,6 @@ Documentación https://www.notion.so/Sistema-de-Informaci-n-05a7adcab99241039692
 PCB/Hardware https://github.com/dviracachas/Hardware-SI-Campus-Inteligente-UN
 
 * **Bicicletas**
+
+
 Documentación: https://github.com/felipeg86/Easyrun
